@@ -1,0 +1,6 @@
+2026-03-01 08:00:01 INFO  Server started on port 8080
+2026-03-01 08:01:15 INFO  Connected to database
+2026-03-01 08:05:33 WARN  High memory usage: 78%
+2026-03-01 08:10:02 ERROR Failed health check: upstream timeout
+2026-03-01 08:10:05 INFO  Retrying connection...
+2026-03-01 08:10:08 INFO  Connection restored

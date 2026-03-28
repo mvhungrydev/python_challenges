@@ -1,0 +1,44 @@
+[
+  {
+    "relative_path": "data/products.csv",
+    "size": 227,
+    "modified": 1774572449.944125,
+    "extension": ".csv",
+    "md5": "49e880ad8f186190ec0f7d3e7bf55ad4"
+  },
+  {
+    "relative_path": "data/users.json",
+    "size": 333,
+    "modified": 1774572441.6412253,
+    "extension": ".json",
+    "md5": "7cdc40086cf247c9b4a5b24ec5658b0f"
+  },
+  {
+    "relative_path": "logs/app.log",
+    "size": 310,
+    "modified": 1774572446.3418002,
+    "extension": ".log",
+    "md5": "fea7dcde40b4f9b52c19d7122fbf56dc"
+  },
+  {
+    "relative_path": "src/auth/login.py",
+    "size": 419,
+    "modified": 1774572429.6729863,
+    "extension": ".py",
+    "md5": "8a82c89f7d36d9ae931a518f9426778a"
+  },
+  {
+    "relative_path": "src/auth/middleware.py",
+    "size": 432,
+    "modified": 1774572433.6049354,
+    "extension": ".py",
+    "md5": "ec1a41ade8bc149d33a74f9dfcae42e1"
+  },
+  {
+    "relative_path": "src/utils/helpers.py",
+    "size": 508,
+    "modified": 1774572437.7714694,
+    "extension": ".py",
+    "md5": "27808c5ef55bb23ea8a626ec8d01a9bc"
+  }
+]

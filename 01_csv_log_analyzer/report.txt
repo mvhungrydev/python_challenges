@@ -1,0 +1,23 @@
+=== Log Analysis Report ===
+Generated: 2026-03-26 22:26:59
+Total entries: 4998
+Malformed rows skipped: 2
+
+--- Counts by Level ---
+INFO    : 2416
+WARN    : 637
+ERROR   : 774
+DEBUG   : 1171
+
+--- Busiest Hour ---
+Hour 01 had 263 entries
+
+--- Top Error-Producing Service ---
+auth-service: 275 errors
+
+--- Top 5 Error Messages ---
+1. (113x) Unhandled exception in request handler
+2. (112x) Max retries exceeded
+3. (106x) SSL certificate validation failed
+4. (96x) Connection timeout to database
+5. (91x) Out of memory error

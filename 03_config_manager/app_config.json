@@ -1,0 +1,32 @@
+{
+  "app": {
+    "name": "MyApp",
+    "version": "2.1.0",
+    "debug": false,
+    "max_workers": 4
+  },
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "name": "myapp_db",
+    "pool_size": 10,
+    "ssl": true
+  },
+  "cache": {
+    "backend": "redis",
+    "host": "localhost",
+    "port": 6379,
+    "ttl": 300
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "/var/log/myapp.log",
+    "max_bytes": 10485760,
+    "backup_count": 5
+  },
+  "features": {
+    "dark_mode": true,
+    "beta_dashboard": false,
+    "rate_limiting": true
+  }
+}
